@@ -18,6 +18,10 @@ def test_word_count_empty():
     assert word_count("\t\n ") == 0
 
 
+def test_word_count_none():
+    assert word_count(None) == 0
+
+
 def test_word_count_extra_whitespace():
     assert word_count("  hello   world  ") == 2
     assert word_count("hello\tworld\nagain") == 3
